@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "device": "cpu",
+  "torch_version": "2.6.0+cpu",
+  "unit_tests_passed": 8,
+  "original_runtime_source_hashes_matched": 110,
+  "base_core_modules_unchanged": 37,
+  "selected_actor_equals_transferred_initial_actor": true,
+  "last_actor_differs_from_selected": true,
+  "selected_actor_episode": 0,
+  "development_case_count": 2,
+  "development_start": 103730100,
+  "development_methods": {
+    "ubisched_guarded": {
+      "completion_rate": 1.0,
+      "deadline_met_rate": 0.9318181818181819,
+      "mean_response_s": 171.2280501558116,
+      "audits_valid": true
+    },
+    "rule_guard": {
+      "completion_rate": 1.0,
+      "deadline_met_rate": 0.9318181818181819,
+      "mean_response_s": 171.2280501558116,
+      "audits_valid": true
+    },
+    "actor": {
+      "completion_rate": 1.0,
+      "deadline_met_rate": 0.8181818181818181,
+      "mean_response_s": 186.68034784983013,
+      "audits_valid": true
+    },
+    "edf": {
+      "completion_rate": 1.0,
+      "deadline_met_rate": 0.8409090909090909,
+      "mean_response_s": 179.04326886335429,
+      "audits_valid": true
+    },
+    "eft": {
+      "completion_rate": 1.0,
+      "deadline_met_rate": 0.8636363636363636,
+      "mean_response_s": 169.2135685416434,
+      "audits_valid": true
+    }
+  },
+  "actual_UE_results": false,
+  "formal_test_reused_for_sync": false,
+  "cloud_execution_verified": false,
+  "new_launchers_and_docs_whitespace_check_passed": true,
+  "imported_snapshot_formatting_preserved": true,
+  "note": "The historical upstream snapshot includes CRLF and trailing spaces; it is intentionally byte-preserved for integrity checks."
+}

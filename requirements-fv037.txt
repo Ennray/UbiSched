@@ -1,0 +1,2 @@
+# Install an appropriate PyTorch 2.6.0 CPU/CUDA build separately.
+numpy>=1.26,<3

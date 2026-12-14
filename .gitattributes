@@ -1,0 +1,4 @@
+# Hash-checked FV037 files must retain their original bytes on Windows too.
+/FV037_22_Business_Scheduling_20261211/** -text
+/run_fv037.py text eol=lf
+/tools/review_fv037.py text eol=lf

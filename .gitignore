@@ -1,0 +1,26 @@
+mnt/
+build*/
+iSSROS/build*/
+iSSROS/build/
+iS2ROS_deploy_arm/
+plugins/assess/build*/
+plugins/select/build*/
+*.so
+*.so.*
+IROS
+*.tar.gz
+__pycache__/
+.vscode/
+.idea/
+*.dat
+*.pyc
+.pytest_cache/
+.ubisched/
+*.egg-info/
+.venv/
+dist/
+
+# Local experiment runs and isolated Python environments.
+.venv-*/
+/outputs/**
+/FV037_22_Business_Scheduling_20261211/validation/

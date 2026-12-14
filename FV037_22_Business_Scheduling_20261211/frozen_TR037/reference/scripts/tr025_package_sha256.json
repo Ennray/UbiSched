@@ -1,0 +1,18 @@
+{
+  "run_TR024.ps1": "609ee9351b564cc252988d4692219cd6dab65de077bab786dde908a18da6238e",
+  "run_TR024_runtime_validation.py": "ae6e2e27e4c53fd045d9279b5af51d031cdd481c26a93347937fb1165341e7a1",
+  "tr024_views.py": "85e96c32e4bed34894276005d3e3a7ce81573171ab1fdd753ada2a0bdf80dde7",
+  "tr024_checks.py": "6ac3d661672035e09776ec5347b670a9849e1e89f8ff917f73676aa5e409dc8f",
+  "tr024_runtime.py": "5609d9b6ba7d27245d1c220e39288e2ddf4eff5250053bc1611baaae8a91e790",
+  "tr024_verify.py": "1c430ece8cdaee08a0c100bd7f1f968b4cf8b3f4aa8dee1ac001c28ae8c3ecaf",
+  "run_device_benchmark.py": "9b5279fbd07bb432ffa766cc34a7a37a7a9181113a387ac04df88ef9702df23f",
+  "run_device_benchmark.ps1": "5930fe22f5f4a86cd7a297c4c4ecd11ff32d5a157fb4d50a4d1735aac7b6ffcd",
+  "ubisched_device_bridge.py": "34175b6c8eaa8775f3416dd2a37d18bf25119d2ca8f5742443974c432374b5c0",
+  "tr024_package_sha256.json": "a63aff2b052e9db00f4714208292aca86689bc5943db45fded1c3d74f79f8cbe",
+  "run_TR025.ps1": "bede3db3e0a605562a3e4b9893d32cfcce607c66df18f704070edd9a3c749df0",
+  "run_TR025_learning_diagnostics.py": "6785170a2b1576edca55b45b2a514391b1edbcdefb709928bd9c2132dfcf1490",
+  "tr025_probe.py": "7f756d69ca127ea859aa1daa863bac855068226d5ec6ff76fbd1d7fa411171d4",
+  "tr025_audit.py": "e6bfb441659514318de97c576e561f49bb71fd31cc0dc69ef398c1ef4deff79b",
+  "tr025_verify.py": "f069a3a50656d3445c0fb714bd39f136123e300cf86bd7857bdfcae3b1b5ba8f",
+  "tr025_checks.py": "8b835e582f4d97ad633c39fc87ae7eebb716e122027d443b1774c1c6e31cc5d7"
+}

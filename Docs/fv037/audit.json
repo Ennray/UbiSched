@@ -1,0 +1,1752 @@
+{
+  "input_sha256": "131a354c11116369b8f86f49a48bbf7cf70be400055f5634aea697c0b7f65d0a",
+  "checks_passed": true,
+  "method_cases": 64,
+  "methods": {
+    "trained_actor": {
+      "businesses": 1408,
+      "on_time": 1056
+    },
+    "ubisched_guarded": {
+      "businesses": 1408,
+      "on_time": 1128
+    },
+    "rule_guard": {
+      "businesses": 1408,
+      "on_time": 1109
+    },
+    "initial_network": {
+      "businesses": 1408,
+      "on_time": 1056
+    },
+    "initial_guarded": {
+      "businesses": 1408,
+      "on_time": 1128
+    },
+    "imitation_only": {
+      "businesses": 1408,
+      "on_time": 1074
+    },
+    "imitation_guarded": {
+      "businesses": 1408,
+      "on_time": 1115
+    },
+    "edf": {
+      "businesses": 1408,
+      "on_time": 1011
+    },
+    "eft": {
+      "businesses": 1408,
+      "on_time": 1125
+    },
+    "eft_sequential": {
+      "businesses": 1408,
+      "on_time": 1089
+    },
+    "published_search_expert": {
+      "businesses": 1408,
+      "on_time": 1151
+    }
+  },
+  "source_hash_count": 110,
+  "workflow_sha256": "ce37cee54a84b1ca09a910a39be259201774ed24cd00898986329ff7b45a06dd",
+  "conditions": {
+    "ubisched_guarded": {
+      "standard": {
+        "total": 484,
+        "on_time": 465
+      },
+      "moderate": {
+        "total": 462,
+        "on_time": 388
+      },
+      "tight": {
+        "total": 462,
+        "on_time": 275
+      }
+    },
+    "eft": {
+      "standard": {
+        "total": 484,
+        "on_time": 449
+      },
+      "moderate": {
+        "total": 462,
+        "on_time": 379
+      },
+      "tight": {
+        "total": 462,
+        "on_time": 297
+      }
+    },
+    "edf": {
+      "standard": {
+        "total": 484,
+        "on_time": 446
+      },
+      "moderate": {
+        "total": 462,
+        "on_time": 349
+      },
+      "tight": {
+        "total": 462,
+        "on_time": 216
+      }
+    },
+    "rule_guard": {
+      "standard": {
+        "total": 484,
+        "on_time": 465
+      },
+      "moderate": {
+        "total": 462,
+        "on_time": 375
+      },
+      "tight": {
+        "total": 462,
+        "on_time": 269
+      }
+    }
+  },
+  "roles": {
+    "ubisched_guarded": {
+      "detection": {
+        "total": 320,
+        "on_time": 256
+      },
+      "detection_update": {
+        "total": 320,
+        "on_time": 294
+      },
+      "localization": {
+        "total": 320,
+        "on_time": 144
+      },
+      "observation_statistics": {
+        "total": 320,
+        "on_time": 316
+      },
+      "global_statistics": {
+        "total": 64,
+        "on_time": 64
+      },
+      "global_report": {
+        "total": 64,
+        "on_time": 54
+      }
+    },
+    "eft": {
+      "detection": {
+        "total": 320,
+        "on_time": 249
+      },
+      "detection_update": {
+        "total": 320,
+        "on_time": 307
+      },
+      "localization": {
+        "total": 320,
+        "on_time": 162
+      },
+      "observation_statistics": {
+        "total": 320,
+        "on_time": 316
+      },
+      "global_statistics": {
+        "total": 64,
+        "on_time": 64
+      },
+      "global_report": {
+        "total": 64,
+        "on_time": 27
+      }
+    },
+    "edf": {
+      "detection": {
+        "total": 320,
+        "on_time": 242
+      },
+      "detection_update": {
+        "total": 320,
+        "on_time": 253
+      },
+      "localization": {
+        "total": 320,
+        "on_time": 82
+      },
+      "observation_statistics": {
+        "total": 320,
+        "on_time": 320
+      },
+      "global_statistics": {
+        "total": 64,
+        "on_time": 64
+      },
+      "global_report": {
+        "total": 64,
+        "on_time": 50
+      }
+    },
+    "rule_guard": {
+      "detection": {
+        "total": 320,
+        "on_time": 255
+      },
+      "detection_update": {
+        "total": 320,
+        "on_time": 292
+      },
+      "localization": {
+        "total": 320,
+        "on_time": 131
+      },
+      "observation_statistics": {
+        "total": 320,
+        "on_time": 317
+      },
+      "global_statistics": {
+        "total": 64,
+        "on_time": 64
+      },
+      "global_report": {
+        "total": 64,
+        "on_time": 50
+      }
+    }
+  },
+  "selected_counts": {
+    "actor": 61,
+    "edf": 123,
+    "eft": 5330,
+    "least_slack": 4
+  },
+  "actor_unique_selected": 61,
+  "validation": [
+    {
+      "checkpoint": "initial",
+      "deadline_met_rate": 0.8196022727272727,
+      "mean_response_s": 166.7463106453032,
+      "business_objective": 35.583885276338876
+    },
+    {
+      "checkpoint": "imitation",
+      "deadline_met_rate": 0.8039772727272727,
+      "mean_response_s": 166.84000737988896,
+      "business_objective": 35.23669972940408
+    },
+    {
+      "checkpoint": "00128",
+      "deadline_met_rate": 0.796875,
+      "mean_response_s": 166.7077803991267,
+      "business_objective": 35.08529805203202
+    },
+    {
+      "checkpoint": "00256",
+      "deadline_met_rate": 0.7982954545454546,
+      "mean_response_s": 167.19993603008325,
+      "business_objective": 35.09850234556361
+    },
+    {
+      "checkpoint": "00384",
+      "deadline_met_rate": 0.8125,
+      "mean_response_s": 167.40519829607342,
+      "business_objective": 35.40347606247731
+    },
+    {
+      "checkpoint": "00512",
+      "deadline_met_rate": 0.7982954545454546,
+      "mean_response_s": 165.54240088965014,
+      "business_objective": 35.15927863404616
+    }
+  ],
+  "paired": {
+    "candidate": "ubisched_guarded",
+    "difference": "candidate minus comparator",
+    "actual_UE_results": false,
+    "energy_comparison_available": true,
+    "energy_measured": false,
+    "interval_unit": "paired numerical scenarios, not independent training runs",
+    "confidence_intervals": "95% percentile bootstrap, exploratory; no multiple-testing correction",
+    "pairs": {
+      "trained_actor": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 1.6280854012538255,
+            "interval95": [
+              1.2152813609520543,
+              2.023942578034603
+            ],
+            "wins": 53,
+            "ties": 0,
+            "losses": 11
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.05113636363636364,
+            "interval95": [
+              0.03407315340909091,
+              0.06818181818181818
+            ],
+            "wins": 46,
+            "ties": 9,
+            "losses": 9
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -13.720510943286063,
+            "interval95": [
+              -16.159972193734415,
+              -11.264597179104884
+            ],
+            "wins": 53,
+            "ties": 0,
+            "losses": 11
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -405.46756216404646,
+            "interval95": [
+              -456.23823791858143,
+              -353.89063753019036
+            ],
+            "wins": 62,
+            "ties": 0,
+            "losses": 2
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -84.50804102134016,
+            "interval95": [
+              -97.28877645296485,
+              -71.04436337458696
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -44474.040072947966,
+            "interval95": [
+              -52084.30519335097,
+              -36312.33187684216
+            ],
+            "wins": 55,
+            "ties": 0,
+            "losses": 9
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -1267.6206153201022,
+            "interval95": [
+              -1459.3316467944735,
+              -1065.6654506188047
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -45741.66068826807,
+            "interval95": [
+              -53528.31365043398,
+              -37376.67532617025
+            ],
+            "wins": 55,
+            "ties": 0,
+            "losses": 9
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "rule_guard": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.28846003586099606,
+            "interval95": [
+              0.12370747441241153,
+              0.47867758028041774
+            ],
+            "wins": 32,
+            "ties": 19,
+            "losses": 13
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.01349431818181818,
+            "interval95": [
+              0.006392045454545448,
+              0.022017045454545456
+            ],
+            "wins": 17,
+            "ties": 44,
+            "losses": 3
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.22949902197287964,
+            "interval95": [
+              -0.5550705763463764,
+              1.0853833141464466
+            ],
+            "wins": 24,
+            "ties": 19,
+            "losses": 21
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -5.86605007515582,
+            "interval95": [
+              -30.69182942165401,
+              17.666138247347668
+            ],
+            "wins": 21,
+            "ties": 25,
+            "losses": 18
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -4.4068994551305405,
+            "interval95": [
+              -9.939276600705423,
+              0.9261489348121597
+            ],
+            "wins": 27,
+            "ties": 21,
+            "losses": 16
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -2724.684077928274,
+            "interval95": [
+              -6081.891188718754,
+              513.4971946728665
+            ],
+            "wins": 27,
+            "ties": 19,
+            "losses": 18
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -66.10349182695751,
+            "interval95": [
+              -149.0891490105806,
+              13.89223402218284
+            ],
+            "wins": 27,
+            "ties": 21,
+            "losses": 16
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -2790.7875697552317,
+            "interval95": [
+              -6231.016609431913,
+              526.8530874074584
+            ],
+            "wins": 27,
+            "ties": 19,
+            "losses": 18
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "initial_network": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 1.6280854012538255,
+            "interval95": [
+              1.2152813609520543,
+              2.023942578034603
+            ],
+            "wins": 53,
+            "ties": 0,
+            "losses": 11
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.05113636363636364,
+            "interval95": [
+              0.03407315340909091,
+              0.06818181818181818
+            ],
+            "wins": 46,
+            "ties": 9,
+            "losses": 9
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -13.720510943286063,
+            "interval95": [
+              -16.159972193734415,
+              -11.264597179104884
+            ],
+            "wins": 53,
+            "ties": 0,
+            "losses": 11
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -405.46756216404646,
+            "interval95": [
+              -456.23823791858143,
+              -353.89063753019036
+            ],
+            "wins": 62,
+            "ties": 0,
+            "losses": 2
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -84.50804102134016,
+            "interval95": [
+              -97.28877645296485,
+              -71.04436337458696
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -44474.040072947966,
+            "interval95": [
+              -52084.30519335097,
+              -36312.33187684216
+            ],
+            "wins": 55,
+            "ties": 0,
+            "losses": 9
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -1267.6206153201022,
+            "interval95": [
+              -1459.3316467944735,
+              -1065.6654506188047
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -45741.66068826807,
+            "interval95": [
+              -53528.31365043398,
+              -37376.67532617025
+            ],
+            "wins": 55,
+            "ties": 0,
+            "losses": 9
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "initial_guarded": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "imitation_only": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.9728690430525742,
+            "interval95": [
+              0.686866717873204,
+              1.257047417547285
+            ],
+            "wins": 50,
+            "ties": 0,
+            "losses": 14
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.03835227272727272,
+            "interval95": [
+              0.026278409090909092,
+              0.05042613636363636
+            ],
+            "wins": 44,
+            "ties": 11,
+            "losses": 9
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -3.521428446888305,
+            "interval95": [
+              -4.9622365926017515,
+              -2.296076296401408
+            ],
+            "wins": 49,
+            "ties": 0,
+            "losses": 15
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -95.44763883412,
+            "interval95": [
+              -124.5011710541163,
+              -66.05651993157016
+            ],
+            "wins": 50,
+            "ties": 1,
+            "losses": 13
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -34.55954376944123,
+            "interval95": [
+              -44.02037630949881,
+              -24.932061056960293
+            ],
+            "wins": 52,
+            "ties": 1,
+            "losses": 11
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -21971.623823533922,
+            "interval95": [
+              -27883.1254125878,
+              -15939.534180203696
+            ],
+            "wins": 54,
+            "ties": 0,
+            "losses": 10
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -518.3931565416178,
+            "interval95": [
+              -660.3056446424811,
+              -373.9809158544043
+            ],
+            "wins": 52,
+            "ties": 1,
+            "losses": 11
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -22490.01698007554,
+            "interval95": [
+              -28543.07767083631,
+              -16317.974304115054
+            ],
+            "wins": 54,
+            "ties": 0,
+            "losses": 10
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "imitation_guarded": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.23915033119474494,
+            "interval95": [
+              0.0139054269825298,
+              0.4759200832727804
+            ],
+            "wins": 37,
+            "ties": 2,
+            "losses": 25
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.00923295454545455,
+            "interval95": [
+              -0.0007102272727272643,
+              0.019176136363636374
+            ],
+            "wins": 22,
+            "ties": 29,
+            "losses": 13
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -0.9825090325839021,
+            "interval95": [
+              -1.9134447682589377,
+              -0.09396341146559133
+            ],
+            "wins": 36,
+            "ties": 2,
+            "losses": 26
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 13.381746805857944,
+            "interval95": [
+              -15.24220065117024,
+              40.70871101930651
+            ],
+            "wins": 21,
+            "ties": 9,
+            "losses": 34
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -9.342938262806468,
+            "interval95": [
+              -17.703791320495004,
+              -1.7788948669016973
+            ],
+            "wins": 31,
+            "ties": 2,
+            "losses": 31
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -5849.738570461248,
+            "interval95": [
+              -10957.621624306777,
+              -1220.1169567387403
+            ],
+            "wins": 32,
+            "ties": 2,
+            "losses": 30
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -140.1440739420969,
+            "interval95": [
+              -265.5568698074247,
+              -26.683423003524098
+            ],
+            "wins": 31,
+            "ties": 2,
+            "losses": 31
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -5989.882644403341,
+            "interval95": [
+              -11222.506144292396,
+              -1248.7586738192188
+            ],
+            "wins": 32,
+            "ties": 2,
+            "losses": 30
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "edf": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 2.284856854998643,
+            "interval95": [
+              1.9602444756215682,
+              2.600980698439719
+            ],
+            "wins": 64,
+            "ties": 0,
+            "losses": 0
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.08309659090909091,
+            "interval95": [
+              0.06818181818181819,
+              0.09730113636363637
+            ],
+            "wins": 53,
+            "ties": 11,
+            "losses": 0
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -12.456323318144717,
+            "interval95": [
+              -13.541020804977727,
+              -11.418131365704047
+            ],
+            "wins": 63,
+            "ties": 0,
+            "losses": 1
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -18.58849366681333,
+            "interval95": [
+              -54.30290405287668,
+              17.95431535378133
+            ],
+            "wins": 35,
+            "ties": 8,
+            "losses": 21
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -9.569766352040103,
+            "interval95": [
+              -15.986753369254725,
+              -2.9078154598802697
+            ],
+            "wins": 40,
+            "ties": 2,
+            "losses": 22
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -7199.465489915099,
+            "interval95": [
+              -11138.182358615995,
+              -3092.519191250457
+            ],
+            "wins": 44,
+            "ties": 0,
+            "losses": 20
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -143.54649528060116,
+            "interval95": [
+              -239.80130053881993,
+              -43.61723189820346
+            ],
+            "wins": 40,
+            "ties": 2,
+            "losses": 22
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -7343.011985195697,
+            "interval95": [
+              -11370.907577208296,
+              -3132.845674672009
+            ],
+            "wins": 44,
+            "ties": 0,
+            "losses": 20
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "eft": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": -0.046188625616992995,
+            "interval95": [
+              -0.3471815794531117,
+              0.2541267416491897
+            ],
+            "wins": 31,
+            "ties": 0,
+            "losses": 33
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.002130681818181812,
+            "interval95": [
+              -0.0106534090909091,
+              0.014914772727272723
+            ],
+            "wins": 28,
+            "ties": 17,
+            "losses": 19
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 2.538098880463493,
+            "interval95": [
+              1.175535128905731,
+              3.819020663783621
+            ],
+            "wins": 23,
+            "ties": 0,
+            "losses": 41
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -104.62934250339885,
+            "interval95": [
+              -139.12762982913563,
+              -70.79418496438849
+            ],
+            "wins": 48,
+            "ties": 0,
+            "losses": 16
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -51.832857056469166,
+            "interval95": [
+              -61.011531934324104,
+              -42.34115932316096
+            ],
+            "wins": 58,
+            "ties": 0,
+            "losses": 6
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -26685.85816794649,
+            "interval95": [
+              -32234.753643248438,
+              -20915.855328558497
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -777.4928558470367,
+            "interval95": [
+              -915.1729790148619,
+              -635.1173898474127
+            ],
+            "wins": 58,
+            "ties": 0,
+            "losses": 6
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -27463.35102379353,
+            "interval95": [
+              -33151.21858421281,
+              -21551.929494900047
+            ],
+            "wins": 57,
+            "ties": 0,
+            "losses": 7
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "eft_sequential": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.4742843670021767,
+            "interval95": [
+              0.08182652976285706,
+              0.8599604059745626
+            ],
+            "wins": 34,
+            "ties": 0,
+            "losses": 30
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.027698863636363633,
+            "interval95": [
+              0.010653409090909085,
+              0.04474431818181818
+            ],
+            "wins": 34,
+            "ties": 18,
+            "losses": 12
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": 3.684289990849839,
+            "interval95": [
+              2.090234356188992,
+              5.253284456686179
+            ],
+            "wins": 14,
+            "ties": 0,
+            "losses": 50
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -137.67433095885428,
+            "interval95": [
+              -166.4427358444045,
+              -109.10819120169096
+            ],
+            "wins": 54,
+            "ties": 0,
+            "losses": 10
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -48.04724008698197,
+            "interval95": [
+              -56.11849513006664,
+              -39.410818623508554
+            ],
+            "wins": 52,
+            "ties": 0,
+            "losses": 12
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -20316.56379226376,
+            "interval95": [
+              -25234.939300308037,
+              -15236.215995032202
+            ],
+            "wins": 52,
+            "ties": 0,
+            "losses": 12
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -720.708601304729,
+            "interval95": [
+              -841.7774269509985,
+              -591.1622793526295
+            ],
+            "wins": 52,
+            "ties": 0,
+            "losses": 12
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -21037.27239356849,
+            "interval95": [
+              -26076.00681183438,
+              -15822.31815392014
+            ],
+            "wins": 52,
+            "ties": 0,
+            "losses": 12
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      },
+      "published_search_expert": {
+        "cases": 64,
+        "metrics": {
+          "business_objective": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": -0.29686085840609167,
+            "interval95": [
+              -0.596939085723635,
+              -0.009251596887134872
+            ],
+            "wins": 34,
+            "ties": 0,
+            "losses": 30
+          },
+          "completion_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": 0.0,
+            "interval95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 64,
+            "losses": 0
+          },
+          "deadline_met_rate": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "higher",
+            "mean_difference": -0.016335227272727272,
+            "interval95": [
+              -0.029829545454545452,
+              -0.00426136363636363
+            ],
+            "wins": 10,
+            "ties": 34,
+            "losses": 20
+          },
+          "mean_response_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -1.7049311343792604,
+            "interval95": [
+              -2.682107716689694,
+              -0.7050455103562666
+            ],
+            "wins": 42,
+            "ties": 0,
+            "losses": 22
+          },
+          "total_tardiness_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -27.20674132564248,
+            "interval95": [
+              -55.69269352387568,
+              -1.917191030060545
+            ],
+            "wins": 33,
+            "ties": 8,
+            "losses": 23
+          },
+          "all_reports_finish_s": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -12.186753147316306,
+            "interval95": [
+              -21.58536562157031,
+              -3.3132772878073076
+            ],
+            "wins": 39,
+            "ties": 0,
+            "losses": 25
+          },
+          "modeled_uav_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -7726.63476957811,
+            "interval95": [
+              -13449.846097374415,
+              -2378.660720999662
+            ],
+            "wins": 39,
+            "ties": 0,
+            "losses": 25
+          },
+          "modeled_host_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -182.80129720974412,
+            "interval95": [
+              -323.78048432355445,
+              -49.699159317108354
+            ],
+            "wins": 39,
+            "ties": 0,
+            "losses": 25
+          },
+          "modeled_total_energy_J": {
+            "paired_cases": 64,
+            "unavailable_cases": 0,
+            "preferred": "lower",
+            "mean_difference": -7909.436066787853,
+            "interval95": [
+              -13777.51011724852,
+              -2433.0805174857314
+            ],
+            "wins": 39,
+            "ties": 0,
+            "losses": 25
+          }
+        },
+        "candidate_status_counts": {
+          "completed": 64
+        },
+        "comparator_status_counts": {
+          "completed": 64
+        }
+      }
+    }
+  },
+  "summary": {
+    "completed": true,
+    "schema": "FV037-civil-22-business-policy-v1",
+    "mode": "train",
+    "device": "cuda",
+    "training_updates": 64,
+    "episodes": 512,
+    "budget_episodes": 1024,
+    "early_stop": true,
+    "teacher_episodes": 128,
+    "imitation_epochs": 48,
+    "best_initialization_stage": "source",
+    "best_adaptation_episodes": 0,
+    "last_actor_weights_changed": true,
+    "selected_actor_weights_changed": false,
+    "heldout": {
+      "trained_actor": {
+        "method": "actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7499999999999999,
+        "mean_response_s": 184.01058166459057,
+        "all_reports_finish_s": 771.3786281315092,
+        "total_tardiness_s": 870.8974402369505,
+        "node_completion_rate": 1.0,
+        "business_objective": 33.419612005631684,
+        "modeled_uav_energy_J": 435280.87970110914,
+        "modeled_host_energy_J": 24199.29613911861,
+        "modeled_total_energy_J": 459480.17584022775
+      },
+      "ubisched_guarded": {
+        "method": "guarded_actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.8011363636363636,
+        "mean_response_s": 170.29007072130452,
+        "all_reports_finish_s": 686.870587110169,
+        "total_tardiness_s": 465.429878072904,
+        "node_completion_rate": 1.0,
+        "business_objective": 35.047697406885504,
+        "modeled_uav_energy_J": 390806.8396281613,
+        "modeled_host_energy_J": 22931.675523798513,
+        "modeled_total_energy_J": 413738.5151519597
+      },
+      "rule_guard": {
+        "method": "rule_guard",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7876420454545455,
+        "mean_response_s": 170.0605716993316,
+        "all_reports_finish_s": 691.2774865652997,
+        "total_tardiness_s": 471.29592814805983,
+        "node_completion_rate": 1.0,
+        "business_objective": 34.759237371024504,
+        "modeled_uav_energy_J": 393531.52370608953,
+        "modeled_host_energy_J": 22997.77901562547,
+        "modeled_total_energy_J": 416529.30272171495
+      },
+      "initial_network": {
+        "method": "actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7499999999999999,
+        "mean_response_s": 184.01058166459057,
+        "all_reports_finish_s": 771.3786281315092,
+        "total_tardiness_s": 870.8974402369505,
+        "node_completion_rate": 1.0,
+        "business_objective": 33.419612005631684,
+        "modeled_uav_energy_J": 435280.87970110914,
+        "modeled_host_energy_J": 24199.29613911861,
+        "modeled_total_energy_J": 459480.17584022775
+      },
+      "initial_guarded": {
+        "method": "guarded_actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.8011363636363636,
+        "mean_response_s": 170.29007072130452,
+        "all_reports_finish_s": 686.870587110169,
+        "total_tardiness_s": 465.429878072904,
+        "node_completion_rate": 1.0,
+        "business_objective": 35.047697406885504,
+        "modeled_uav_energy_J": 390806.8396281613,
+        "modeled_host_energy_J": 22931.675523798513,
+        "modeled_total_energy_J": 413738.5151519597
+      },
+      "imitation_only": {
+        "method": "actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7627840909090908,
+        "mean_response_s": 173.8114991681928,
+        "all_reports_finish_s": 721.4301308796103,
+        "total_tardiness_s": 560.8775169070241,
+        "node_completion_rate": 1.0,
+        "business_objective": 34.074828363832935,
+        "modeled_uav_energy_J": 412778.46345169516,
+        "modeled_host_energy_J": 23450.068680340126,
+        "modeled_total_energy_J": 436228.53213203524
+      },
+      "imitation_guarded": {
+        "method": "guarded_actor",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7919034090909091,
+        "mean_response_s": 171.2725797538884,
+        "all_reports_finish_s": 696.2135253729755,
+        "total_tardiness_s": 452.0481312670461,
+        "node_completion_rate": 1.0,
+        "business_objective": 34.808547075690754,
+        "modeled_uav_energy_J": 396656.57819862245,
+        "modeled_host_energy_J": 23071.819597740607,
+        "modeled_total_energy_J": 419728.39779636305
+      },
+      "edf": {
+        "method": "edf",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7180397727272727,
+        "mean_response_s": 182.74639403944923,
+        "all_reports_finish_s": 696.4403534622091,
+        "total_tardiness_s": 484.01837173971734,
+        "node_completion_rate": 1.0,
+        "business_objective": 32.76284055188686,
+        "modeled_uav_energy_J": 398006.3051180763,
+        "modeled_host_energy_J": 23075.222019079112,
+        "modeled_total_energy_J": 421081.5271371554
+      },
+      "eft": {
+        "method": "eft",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7990056818181819,
+        "mean_response_s": 167.751971840841,
+        "all_reports_finish_s": 738.7034441666382,
+        "total_tardiness_s": 570.0592205763029,
+        "node_completion_rate": 1.0,
+        "business_objective": 35.093886032502496,
+        "modeled_uav_energy_J": 417492.6977961077,
+        "modeled_host_energy_J": 23709.168379645547,
+        "modeled_total_energy_J": 441201.8661757533
+      },
+      "eft_sequential": {
+        "method": "eft_sequential",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.7734375,
+        "mean_response_s": 166.60578073045465,
+        "all_reports_finish_s": 734.917827197151,
+        "total_tardiness_s": 603.1042090317583,
+        "node_completion_rate": 1.0,
+        "business_objective": 34.57341303988332,
+        "modeled_uav_energy_J": 411123.403420425,
+        "modeled_host_energy_J": 23652.38412510324,
+        "modeled_total_energy_J": 434775.78754552826
+      },
+      "published_search_expert": {
+        "method": "published_search_expert",
+        "cases": 64,
+        "actual_UE_results": false,
+        "completion_rate": 1.0,
+        "deadline_met_rate": 0.8174715909090908,
+        "mean_response_s": 171.99500185568377,
+        "all_reports_finish_s": 699.0573402574853,
+        "total_tardiness_s": 492.6366193985465,
+        "node_completion_rate": 1.0,
+        "business_objective": 35.344558265291596,
+        "modeled_uav_energy_J": 398533.4743977393,
+        "modeled_host_energy_J": 23114.476821008255,
+        "modeled_total_energy_J": 421647.9512187476
+      }
+    },
+    "workflow_nodes": 42,
+    "businesses": 22,
+    "regional_businesses": 20,
+    "shared_host_count": 1,
+    "flight_commands_sent": 0,
+    "actual_UE_validation": false,
+    "wall_s": 6427.284207600009,
+    "energy": {
+      "kind": "uncalibrated phase power estimates",
+      "measured": false,
+      "reward_coefficient": 0.0
+    }
+  },
+  "test_seeds": [
+    103740000,
+    103740063
+  ]
+}

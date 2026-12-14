@@ -1,0 +1,13 @@
+{
+  "tr023_reference_source_sha256.json": "dda5355d40aeb21862e3194bd14cf1c7929abcec540b10ae9e94df11f65d96fc",
+  "tr023_checks.py": "5a2fde626225102012cdd1a5d1184f43201e52a4c09db36c36cd049cf5e5527e",
+  "tr023_trace_audit.py": "260d26ffe1d04a2ffb9dbe5d80b270bfb680fbd55b2d0e68a5e4ef08656e0e2c",
+  "tr023_fast_env.py": "961cfd276df1dac1568c8cd8192831f2f06a6f8c0b4429b178460b4f30bc51dd",
+  "tr023_models.py": "3cd8d7a660ca30c0fdff451ae5fd45385774d41412f67ed2c38bbc18868ca62a",
+  "run_TR023_expanded_training.py": "00dccc8be0bfb828e11d6955937f1e81f256ce09f5e70126235972aea5d760ec",
+  "tr023_ppo_update.py": "6dd1c411422245a90475a0dcceaff4e4f24f9227af2ebe2794194883b2944b5c",
+  "tr023_verify.py": "d10cedf751ac5a1c80895d3385bcea3c24c51afc13b29194eb61d6163cea829f",
+  "tr023_support.py": "24c9f067cb9d816fcd86c8b5d0762cd5f61fe9e5fe7895a3d64cc1bf1be562c1",
+  "tr023_scenarios.py": "fde0aa8e2ae883b7713d92efcad53b62fedc407b588fddb8196954be8bb5181a",
+  "run_TR023.ps1": "1ce87d82b46ea0ceafc8ee4ec0e54ed664df8fa4bcc41a2d06d8156e91fe09de"
+}

@@ -1,0 +1,14 @@
+{
+  "source_code_library_file_id": "libfile_1bcf64d5175c81919917a18084210459",
+  "source_gpu_model_library_file_id": "libfile_367ad45ce4508191a2a19c2d06ccc9ad",
+  "source_task_plan_library_file_id": "libfile_18a6c20e4bcc8191abae6b7877358ef5",
+  "upstream_code_frozen": true,
+  "modified_files": [
+    "scripts/export_tables.py",
+    "scripts/business_reward.py",
+    "scripts/civil_env.py",
+    "scripts/warmstart.py",
+    "scripts/published_rollout.py",
+    "scripts/civil_train.py"
+  ]
+}

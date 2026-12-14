@@ -1,0 +1,37 @@
+{
+  "TR029": {
+    "11": "862ec23213072dad3bb47388a0cc6bcc9e69b2550b37ec4cf01d05793e2de62c",
+    "29": "a11e51954805c30c6ee16d743d102c1ae29c3ecdb09a91e03d4f1b4805d5a563",
+    "47": "248366912168266300c9ffd7d91a05a559d22f0e980065bbf00b63d4515471ee"
+  },
+  "TR031": {
+    "mlp_11": "8ea8d756bab575ecee428a61a0be0eabcef009f708767ea4d2770d7fccc3769a",
+    "mlp_29": "e3ba4469f84dc2542debde79bd54d61874929f90c208cfaf1b1caa4559eb3fcd",
+    "mlp_47": "39489d28953537da1deb3723f9e4c65ecea65d694a04461a0a263907664863c1",
+    "transformer_11": "251a3b4a60d8b8594a48bcde827e2ba964446f17124e3f9da00e466249968b98",
+    "transformer_29": "0172ea15a6a404e0c69897de3c77312d28a61aaaad004f86fb9cac481b3433e7",
+    "transformer_47": "fc8c58efa056321dd74064fb7c373426b426364cb642a75604be8d527a49ce2a",
+    "graph_transformer_11": "552e62269a825776e564f1cfdb18f5ca8f35b6fb1dbf5e384b0ad3b131f31675",
+    "graph_transformer_29": "6e54fd8f194ccc6e421138c110f1acb9075db90e21d011f06d79635d150dc0ec",
+    "graph_transformer_47": "5223ad67b675e149de1867b6e46d1258e5f71e6b7cbc586e18c42fbb08dd98b2"
+  },
+  "TR032": {
+    "graph_event_wait_11": "3bfaf63ef3dd812dcc966c6ca5810f932d4fd658f6c466f8b5973079890a5838",
+    "graph_event_wait_29": "cf48f3ce7ef7789b49ac1a54df7bee3c33ee07be7b272e76df1c2b71245278ca",
+    "graph_event_wait_47": "d9b7008257b9be23a4dcc1130ed88a6b90dc76a711534bfc582d40a65d5fd105",
+    "graph_no_peer_11": "a7bb92f22863a703a2e4053d6c8741d7433acded3e83da5478211bc3e4b26bde",
+    "graph_no_peer_29": "12400489f87a57d55aecb301cf15390cb86829ace1f80cd12f5f8fee3b8ddf19",
+    "graph_no_peer_47": "6791ac2d78e3f40a9fb7968ac5b3e80f72376df0206ce8131d5309962523795f",
+    "transformer_no_explicit_graph_11": "344a789f7014a172f228807d59bdda17a4729a210376f2c3c52439040ce74f5c",
+    "transformer_no_explicit_graph_29": "791fbef2323ace0c7c5a0bd688613ab1a4ef589ef881cd43d424cd859435dfc8",
+    "transformer_no_explicit_graph_47": "80ed8bb6188d23859b26fc9084638d2ef116d4ab6197317bf70f74cc6ff9ae91"
+  },
+  "TR033": {
+    "mlp_event_wait_seed47": "bd5f7120a6ec3d11589f264a65bd5bac5b889e2fd055b7cf15bee7fb9348727e",
+    "transformer_event_wait_seed29": "b3879d05ed04fbdf65330924b7330fd2afdbab824d636e960c583853d00f5632",
+    "mlp_event_wait_seed29": "185ffb5cca3d738813893b598fc0d22a71831f0e5108b632fc6a698c6a459aec",
+    "transformer_event_wait_seed47": "99a0bc18e5003e5747ae86f188f0b3df726ed76aa763890fbd672c79eeadc49a",
+    "transformer_event_wait_seed11": "de8fc81393ad5cf28c43c994ebd4c18adf496e3870e28e24bc994d8d98af89f8",
+    "mlp_event_wait_seed11": "9ed0734598ed97f3348da030642d79c3ba11baeb338bdd748f9c0050d3472db0"
+  }
+}

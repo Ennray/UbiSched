@@ -1,0 +1,11 @@
+{
+  "run_TR024.ps1": "609ee9351b564cc252988d4692219cd6dab65de077bab786dde908a18da6238e",
+  "run_TR024_runtime_validation.py": "ae6e2e27e4c53fd045d9279b5af51d031cdd481c26a93347937fb1165341e7a1",
+  "tr024_views.py": "85e96c32e4bed34894276005d3e3a7ce81573171ab1fdd753ada2a0bdf80dde7",
+  "tr024_checks.py": "6ac3d661672035e09776ec5347b670a9849e1e89f8ff917f73676aa5e409dc8f",
+  "tr024_runtime.py": "5609d9b6ba7d27245d1c220e39288e2ddf4eff5250053bc1611baaae8a91e790",
+  "tr024_verify.py": "1c430ece8cdaee08a0c100bd7f1f968b4cf8b3f4aa8dee1ac001c28ae8c3ecaf",
+  "run_device_benchmark.py": "9b5279fbd07bb432ffa766cc34a7a37a7a9181113a387ac04df88ef9702df23f",
+  "run_device_benchmark.ps1": "5930fe22f5f4a86cd7a297c4c4ecd11ff32d5a157fb4d50a4d1735aac7b6ffcd",
+  "ubisched_device_bridge.py": "34175b6c8eaa8775f3416dd2a37d18bf25119d2ca8f5742443974c432374b5c0"
+}

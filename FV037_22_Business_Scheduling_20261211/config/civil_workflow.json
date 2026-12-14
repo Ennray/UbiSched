@@ -1,0 +1,354 @@
+{
+  "schema": "FV037-civil-22-business-v1",
+  "application": "Synthetic civilian inspection scheduling; no UE route or military scene binding",
+  "business_types": [
+    "detection",
+    "localization",
+    "observation_statistics"
+  ],
+  "threat_assessment": false,
+  "region_namespace": "Five synthetic civilian areas only; not bound to any supplied UE map",
+  "regions": [
+    {
+      "id": "G1",
+      "point_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "priority": 3,
+      "release_s": {
+        "detection": 0,
+        "localization": 90,
+        "observation_statistics": 210,
+        "detection_update": 330
+      },
+      "map_binding_confirmed": false
+    },
+    {
+      "id": "G2",
+      "point_ids": [
+        9,
+        10
+      ],
+      "priority": 2,
+      "release_s": {
+        "detection": 0,
+        "localization": 150,
+        "observation_statistics": 270,
+        "detection_update": 390
+      },
+      "map_binding_confirmed": false
+    },
+    {
+      "id": "G3",
+      "point_ids": [
+        5,
+        6
+      ],
+      "priority": 3,
+      "release_s": {
+        "detection": 0,
+        "localization": 150,
+        "observation_statistics": 270,
+        "detection_update": 390
+      },
+      "map_binding_confirmed": false
+    },
+    {
+      "id": "G4",
+      "point_ids": [
+        7,
+        8
+      ],
+      "priority": 1,
+      "release_s": {
+        "detection": 60,
+        "localization": 210,
+        "observation_statistics": 330,
+        "detection_update": 450
+      },
+      "map_binding_confirmed": false
+    },
+    {
+      "id": "G5",
+      "point_ids": [
+        11,
+        12
+      ],
+      "priority": 2,
+      "release_s": {
+        "detection": 120,
+        "localization": 270,
+        "observation_statistics": 390,
+        "detection_update": 510
+      },
+      "map_binding_confirmed": false
+    }
+  ],
+  "points_world_ned_m": {
+    "1": [
+      120,
+      80,
+      -50
+    ],
+    "2": [
+      180,
+      80,
+      -50
+    ],
+    "3": [
+      180,
+      140,
+      -50
+    ],
+    "4": [
+      120,
+      140,
+      -50
+    ],
+    "9": [
+      300,
+      100,
+      -50
+    ],
+    "10": [
+      360,
+      100,
+      -50
+    ],
+    "5": [
+      120,
+      300,
+      -50
+    ],
+    "6": [
+      180,
+      300,
+      -50
+    ],
+    "7": [
+      420,
+      300,
+      -50
+    ],
+    "8": [
+      480,
+      300,
+      -50
+    ],
+    "11": [
+      500,
+      60,
+      -50
+    ],
+    "12": [
+      560,
+      60,
+      -50
+    ]
+  },
+  "homes_world_ned_m": {
+    "UAV1": [
+      0,
+      0,
+      0
+    ],
+    "UAV2": [
+      -5,
+      0,
+      0
+    ],
+    "UAV3": [
+      5,
+      0,
+      0
+    ]
+  },
+  "payloads": {
+    "UAV1": [
+      "rgb",
+      "depth"
+    ],
+    "UAV2": [
+      "ir",
+      "depth"
+    ],
+    "UAV3": [
+      "rgb",
+      "ir"
+    ]
+  },
+  "model": {
+    "time_scale_s": 30.0,
+    "launch_s": 22.4,
+    "transit_m_s": 8.0,
+    "approach_m_s": 3.0,
+    "approach_distance_m": 30.0,
+    "segment_overhead_s": 18.0,
+    "short_segment_overhead_s": 9.0,
+    "frames_per_point": 3,
+    "capture_seconds_per_frame": 0.298506368,
+    "detection_seconds_per_frame": 2.5,
+    "localization_seconds_per_frame": 0.2,
+    "statistics_seconds_per_frame": 0.05,
+    "global_statistics_seconds": 0.2,
+    "deadline_offsets_s": {
+      "detection": 400.0,
+      "localization": 360.0,
+      "observation_statistics": 180.0,
+      "global_statistics": 180.0,
+      "detection_update": 400.0,
+      "global_report": 180.0
+    },
+    "cache_reuse": false,
+    "weather_quality_adaptation": false,
+    "global_report_seconds": 1.0
+  },
+  "training": {
+    "max_tasks": 48,
+    "max_resources_per_agent": 3,
+    "aircraft": 3,
+    "shared_host_agents": 1,
+    "batch_episodes": 8,
+    "episodes": 1024,
+    "validation_every": 128,
+    "validation_cases": 32,
+    "test_cases": 64,
+    "max_steps": 600
+  },
+  "provenance": {
+    "geometry": "Explicit synthetic civilian coordinates, not UE/AirSim coordinates or measured routes",
+    "processing_model": "Configured assumed durations; not detection accuracy measurements",
+    "deadlines": "Assumed relative slack; three predeclared conditions (1.0, 0.75, 0.5), identical across methods for each case; not real SLA",
+    "arrivals": "Fixed release table for every case; no randomized arrival times",
+    "priorities": "User numerical task grades only; no target types or threat interpretation",
+    "weather": "Not modeled in this round; no weather-adaptive performance claim"
+  },
+  "scope": "Numerical scheduling of 22 civilian business jobs, 42 internal nodes. No UE, perception accuracy, weather adaptation, or real hardware energy validation.",
+  "global_statistics_release_s": 420.0,
+  "localization_contract": {
+    "fresh_frame_detection": true,
+    "depth_registration_required_in_UE": true,
+    "target_identity_not_inferred_across_time": true
+  },
+  "reward": {
+    "regional_completion": 1.0,
+    "priority_completion_bonus": 0.1,
+    "on_time_completion": 1.0,
+    "response_cost_per_30s": 0.05,
+    "unfinished_at_budget_end": 1.0,
+    "invalid_action": -0.5,
+    "stalled": -1.0
+  },
+  "features": {
+    "task_append": [
+      "requires_depth",
+      "regional_business_terminal",
+      "released_business_age_30s",
+      "execution_endpoint_x_100m",
+      "execution_endpoint_y_100m",
+      "execution_endpoint_z_100m",
+      "route_points_div4"
+    ],
+    "resource_append": [
+      "owner_has_depth"
+    ],
+    "pair_append": [
+      "published_depth_reservation_pressure",
+      "per_other_owner: feasible, best_current_latency, release_wait, has_depth, estimated_available_xyz (7 values x 3 owners)"
+    ],
+    "future_jobs_visible": false
+  },
+  "learning": {
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0005,
+    "ppo_epochs": 10
+  },
+  "case_split": {
+    "teacher_train_start": 103700000,
+    "train_start": 103710000,
+    "validation_start": 103720000,
+    "development_start": 103730000,
+    "test_start": 103740000,
+    "previous_tests_used_for_diagnosis": [
+      7300000,
+      8400000,
+      9400000
+    ]
+  },
+  "warmstart": {
+    "source": "FV031 GPU validation-selected episode 128",
+    "file": "model/FV031_GPU_best.pt",
+    "sha256": "d7c3bd02c480cedbdd55b6c6df38eeefa48cf8747f37cd3e105331846b09d4b9",
+    "source_schema": "FV031-rule-guided-policy-v2",
+    "source_workflow_sha256": "45cd080ac110f76a3086af7ae74c548987e33e749d47cb0c5ff3190d2c48c9fb",
+    "source_episode": 128
+  },
+  "checkpoint_selection": {
+    "primary": "22-business deadline_met_rate",
+    "secondary": "22-business completion_rate",
+    "tie_breaker": "mean_response_s"
+  },
+  "imitation": {
+    "teacher": "published_search_expert",
+    "episodes": 128,
+    "epochs": 48,
+    "batch_size": 256,
+    "learning_rate": 0.0005,
+    "data_source": "Published-task search decisions only; no future tasks or official dataset"
+  },
+  "energy_model": {
+    "schema": "engineering-piecewise-power-v1",
+    "measured": false,
+    "units": "W, s, J",
+    "ground_standby_W": 5.0,
+    "takeoff_W": 260.0,
+    "transfer_W": 220.0,
+    "hover_base_W": 200.0,
+    "sensor_increment_W": {
+      "rgb": 2.0,
+      "ir": 2.0,
+      "depth": 4.0
+    },
+    "host_idle_W": 15.0,
+    "host_active_W": 60.0,
+    "battery_limit_enabled": false,
+    "reward_coefficient": 0.0,
+    "scope": "Explicit uncalibrated assumptions; episode interval only; no return flight or strategy inference energy"
+  },
+  "planning": {
+    "candidate_budget": 5,
+    "continuation": "eft",
+    "published_only": true,
+    "fifth_candidate_actor_or_priority_control": true,
+    "training_reference": "All feasible canonical single assignments plus five rules; only current published information"
+  },
+  "terminal_roles": [
+    "detection",
+    "detection_update",
+    "localization",
+    "observation_statistics"
+  ],
+  "regional_businesses": 20,
+  "all_businesses": 22,
+  "workflow_nodes": 42,
+  "global_report_release_s": 600.0,
+  "deadline_conditions": [
+    {
+      "name": "standard",
+      "scale": 1.0
+    },
+    {
+      "name": "moderate",
+      "scale": 0.75
+    },
+    {
+      "name": "tight",
+      "scale": 0.5
+    }
+  ]
+}
